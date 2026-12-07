@@ -1,0 +1,1 @@
+import{n as e}from"./ReportContext-CHgUVatO.js";import{t}from"./CompareWorkbench-B9hQUuSI.js";import{G as n,a as r}from"./index-BeGt06wv.js";var i=n();function a(){let{reportId:n}=r.useParams(),{doc:a,update:o}=e();return a?(0,i.jsx)(t,{doc:a,update:o,reportId:n}):null}export{a as component};
