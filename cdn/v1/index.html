@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>xReporter · Generate reports</title>
+<style>
+:root{color-scheme:light dark;--bg:#f2eee8;--surface:#f7f3ed;--ink:#181816;--muted:#635e56;--active:#e9dfd4;--focus:#365d80;font:14px Inter,system-ui,sans-serif}
+@media(prefers-color-scheme:dark){:root{--bg:#151515;--surface:#1c1c1c;--ink:#f4eee5;--muted:#b7afa5;--active:#302a26;--focus:#8bb7dd}}
+body{margin:0;background:var(--bg);color:var(--ink)}main{max-width:1000px;margin:0 auto;padding:24px}
+header{display:flex;align-items:center;gap:12px;margin-bottom:24px}header img{width:40px;height:40px}
+h1{font-size:26px;margin:0}h2{font-size:20px;margin:0 0 8px}p{margin:0 0 12px;color:var(--muted)}
+section{display:grid;gap:12px;align-content:start;background:var(--surface);border-radius:12px;padding:20px}
+.grid{display:grid;grid-template-columns:1.15fr 1fr;gap:16px}label{display:block;font-weight:600}input{display:block;margin-top:8px;max-width:100%}
+input::file-selector-button,a.download{border:0;border-radius:7px;background:var(--active);padding:8px 12px;color:var(--ink);font:inherit;font-weight:600;cursor:pointer;transition:transform 140ms cubic-bezier(.2,.75,.25,1)}
+a.download{display:inline-block;justify-self:start;text-decoration:none}a.download[hidden]{display:none}
+:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+@media(max-width:620px){.grid{grid-template-columns:1fr}main{padding:12px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<script type="module" src="./workbench.js"></script>
+</head>
+<body><main>
+<header><img src="./icon.svg" width="40" height="40" alt=""><div><h1>xReporter</h1><p>Process reports in this browser.</p></div></header>
+<div class="grid">
+<section><div><h2>Generate a report</h2><p>Choose a results folder, or select individual files and ZIPs.</p></div>
+<label>Folder<input type="file" id="folder" webkitdirectory multiple></label>
+<label>Files<input type="file" id="files" multiple></label>
+<label>Reporter config (optional)<input type="file" id="reporter-config" accept=".json,application/json"></label>
+<div role="status" id="report-status"></div>
+<a class="download" id="report-download" hidden>Download HTML</a>
+<a class="download" id="run-download" hidden>Download run summary</a><div id="reporter-downloads"></div></section>
+<section><div><h2>Compare runs</h2><p>Select run summaries and gate results for an offline dashboard.</p></div>
+<label>Run and gate files<input type="file" id="runs" accept=".json" multiple></label>
+<div role="status" id="dash-status"></div>
+<a class="download" id="dash-download" hidden>Download dashboard</a></section>
+</div>
+</main></body></html>

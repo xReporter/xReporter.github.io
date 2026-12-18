@@ -1,7 +1,7 @@
 {
   "name": "xReporter",
   "short_name": "xReporter",
-  "description": "Local-first reporting and documentation workspace that turns any folder of files into an editable, portable document.",
+  "description": "Turn your files into editable reports. Install xReporter once online, then open and use the app offline.",
   "id": "/",
   "start_url": "/",
   "scope": "/",

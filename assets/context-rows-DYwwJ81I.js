@@ -1,0 +1,1 @@
+function e(e,t=2){let n=Array(e.length).fill(!1);e.forEach((r,i)=>{if(r.type!==`same`)for(let r=Math.max(0,i-t);r<=Math.min(e.length-1,i+t);r+=1)n[r]=!0});let r=[],i=0;return e.forEach((e,t)=>{n[t]?(i&&r.push({type:`skip`,count:i}),i=0,r.push(e)):i+=1}),i&&r.push({type:`skip`,count:i}),r}export{e as t};
