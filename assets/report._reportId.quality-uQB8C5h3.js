@@ -1,1 +1,0 @@
-import{n as e}from"./ReportContext-BH8khMkd.js";import{t}from"./QualityView-CDdVxzr-.js";import{At as n}from"./index-C4nDG-p-.js";var r=n();function i(){let{doc:n,update:i,previewFile:a,saveNow:o}=e();return n?(0,r.jsx)(t,{doc:n,previewFile:a,updateReport:i,saveReport:o,update:i}):null}export{i as component};
