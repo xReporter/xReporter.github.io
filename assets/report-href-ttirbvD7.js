@@ -1,0 +1,1 @@
+import{Vt as e}from"./index-BbNtgM4q.js";function t(t,n,r={},i){return`/report/`+encodeURIComponent(t)+`/`+n+e(r)+(i?`#`+encodeURIComponent(i):``)}export{t};

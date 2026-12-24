@@ -30,11 +30,11 @@ a.download{display:inline-block;justify-self:start;text-decoration:none}a.downlo
 <label>Files<input type="file" id="files" multiple></label>
 <label>Reporter config (optional)<input type="file" id="reporter-config" accept=".json,application/json"></label>
 <div role="status" id="report-status"></div>
-<a class="download" id="report-download" hidden>Download HTML</a>
+<a class="download" id="report-download" hidden>Download HTML</a> <a class="download" id="portable-download" hidden>Download report JSON</a>
 <a class="download" id="run-download" hidden>Download run summary</a><div id="reporter-downloads"></div></section>
 <section><div><h2>Compare runs</h2><p>Select run summaries and gate results for an offline dashboard.</p></div>
 <label>Run and gate files<input type="file" id="runs" accept=".json" multiple></label>
 <div role="status" id="dash-status"></div>
-<a class="download" id="dash-download" hidden>Download dashboard</a></section>
+<a class="download" id="dash-download" hidden>Download dashboard</a><a class="download" id="dash-data" hidden>Download dashboard JSON</a></section>
 </div>
 </main></body></html>

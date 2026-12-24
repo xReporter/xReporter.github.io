@@ -1,0 +1,1 @@
+import{n as e}from"./ReportContext-bM--z-F5.js";import{t}from"./DocumentView-CmwJs3BU.js";import{Bt as n}from"./index-BbNtgM4q.js";var r=n();function i(){let{doc:n,update:i,editMode:a}=e();return(0,r.jsx)(t,{doc:n,update:a?i:void 0})}export{i as component};
